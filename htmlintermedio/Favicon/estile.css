@@ -1,0 +1,28 @@
+body{
+margin: 10%;
+BACKGROUND-COLOR: #e36565;
+BORDER: 8px solid #fd5757;
+WIDTH: 80%;
+HEIGHT: 290%;
+TEXT-ALIGN: CENTER;
+}
+
+input{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 12px;
+}
+
+.form_input{
+    padding: 6px 12px;
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+
+form{
+    margin: auto;
+    padding: 20px;
+    background-color: #6a2020;
+}

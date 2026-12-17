@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIO DE CONTACTO</title>
+    <link rel="icon" href="../IMG/favicon.PNG" type="image/png">
+    <link rel="stylesheet" href="estile.css">
+</head>
+<body>
+    <form>
+        <h2>Formulario de Contacto</h2>
+
+        <div class="form_input">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Nombre">
+        </div>
+
+        <div class="form_input">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="correo" placeholder="yomaraquim@gmail.com">
+        </div>
+
+        <div class="form_input">
+            <label for="sel">Tipo de usuario:</label>
+            <select id="sel" name="sel">
+                <option value="administrador">Administrador</option>
+                <option value="cajero">Cajero</option>
+                <option value="tesorero">Tesorero</option>
+            </select>
+        </div>
+
+        <div class="form_input">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Escriba un mensaje"></textarea>
+        </div>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
